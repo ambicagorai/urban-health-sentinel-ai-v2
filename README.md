@@ -72,15 +72,6 @@ User Input → Data Processing → Risk Prediction → AI Explanation → Action
 
 ---
 
-##  Demo
-
-###  Application Interface
-
-*(Add your screenshot here)*
-
-```markdown
-![Demo](screenshot.png)
-```
 
 ---
 
